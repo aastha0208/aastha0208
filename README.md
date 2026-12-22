@@ -38,9 +38,9 @@ Jira · Confluence · Miro · Figma · Agile / SAFe
 ## 🚀 Featured Projects
 
 ### Product Roast Arena
-**Multi-model AI review for deciding whether a product idea is ready for engineering**
+**Four AI critic personas, multiple models, one verdict on whether a product idea is ready for engineering**
 
-Helps product managers and engineering leads surface the objections that usually arrive late, in design review, security review or after launch, while the plan is still cheap to change. Four AI critics challenge an idea or spec from the business, engineering, user and security perspectives, and a referee turns their views into a clear call: proceed, proceed with conditions, or rework.
+Four AI critic personas, the Skeptical Buyer, the 3 AM Engineer, the Impatient User and the Gatekeeper (security and compliance), challenge an idea or spec before engineering time is committed. They surface the objections that usually arrive late, in design review, security review or after launch, and a referee turns their views into a clear call: proceed, proceed with conditions, or rework.
 
 Claude, GPT and Gemini can each review the same spec independently. The app shows where their verdicts agree or split, then consolidates their findings into one prioritized list, with every point traced to its source.
 
