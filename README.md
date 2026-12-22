@@ -37,6 +37,24 @@ Jira · Confluence · Miro · Figma · Agile / SAFe
 
 ## 🚀 Featured Projects
 
+### Product Roast Arena
+**Four AI critics, across multiple models, test whether product work is ready for its next stage**
+
+Four AI critic personas, the Skeptical Buyer, the 3 AM Engineer, the Impatient User and the Gatekeeper (security and compliance), challenge product work before the team commits to the next step. They surface the objections that usually arrive late, in design review, security review or after launch, and a referee turns their views into a clear call: proceed, proceed with conditions, or rework.
+
+The bar changes with the stage, so early ideas are not judged like finished specs:
+- **Idea:** ready for discovery?
+- **Proposal:** ready for prioritization?
+- **Specification:** ready for engineering?
+- **Pricing change:** ready for rollout?
+- **AI workflow:** ready for controlled deployment?
+
+Multiple AI models, such as GPT, Claude and Gemini, can each review the same text independently. The app shows where their verdicts agree or split, then consolidates their findings into one prioritized list, with every point traced to its source.
+
+My product focus: matching the bar to the decision at hand, making cross-functional trade-offs explicit, holding every finding to evidence, and using multiple models to avoid relying on one AI's blind spots, with disagreement flagged for human judgment.
+
+Explore the project → https://github.com/aastha0208/product-roast-arena
+
 ### Prompt Eval Gate
 **Decision support for releasing AI prompt changes**
 
