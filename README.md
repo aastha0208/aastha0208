@@ -40,11 +40,18 @@ Jira · Confluence · Miro · Figma · Agile / SAFe
 ### Product Roast Arena
 **Four AI critics, across multiple models, test whether product work is ready for its next stage**
 
-A Skeptical Buyer, a 3 AM Engineer, an Impatient User and a security Gatekeeper surface objections while they are still cheap to fix. A referee then makes the call: proceed, proceed with conditions, or rework.
+Four AI critic personas, the Skeptical Buyer, the 3 AM Engineer, the Impatient User and the Gatekeeper (security and compliance), challenge product work before the team commits to the next step. They surface the objections that usually arrive late, in design review, security review or after launch, and a referee turns their views into a clear call: proceed, proceed with conditions, or rework.
 
-The bar fits the stage: ideas are judged for discovery, proposals for prioritization, specs for engineering. Claude, GPT and Gemini can each review independently, and the app shows where they disagree and combines their findings into one prioritized list.
+The bar changes with the stage, so early ideas are not judged like finished specs:
+- **Idea:** ready for discovery?
+- **Proposal:** ready for prioritization?
+- **Specification:** ready for engineering?
+- **Pricing change:** ready for rollout?
+- **AI workflow:** ready for controlled deployment?
 
-My product focus: making cross-functional trade-offs explicit, holding every finding to evidence, and keeping the final decision with people.
+Multiple AI models, such as GPT, Claude and Gemini, can each review the same text independently. The app shows where their verdicts agree or split, then consolidates their findings into one prioritized list, with every point traced to its source.
+
+My product focus: matching the bar to the decision at hand, making cross-functional trade-offs explicit, holding every finding to evidence, and using multiple models to avoid relying on one AI's blind spots, with disagreement flagged for human judgment.
 
 Explore the project → https://github.com/aastha0208/product-roast-arena
 
