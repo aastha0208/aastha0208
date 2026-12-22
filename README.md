@@ -38,11 +38,11 @@ Jira · Confluence · Miro · Figma · Agile / SAFe
 ## 🚀 Featured Projects
 
 ### Product Roast Arena
-**Cross-functional review of a product idea before engineering starts**
+**Decision support for committing engineering time to a product idea**
 
-Four AI critics (a skeptical buyer, a 3 AM engineer, an impatient user and a security gatekeeper) review an idea or spec, then The Referee weighs their views into one verdict with the top fixes. Claude, GPT and Gemini can each give an opinion, and their findings combine into one short checklist.
+Helps product managers and engineering leads surface the objections that usually arrive late, in design review, security review or after launch, while the plan is still cheap to change. Four AI critics challenge an idea or spec from the business, engineering, user and security perspectives, and a referee turns their views into a clear call: proceed, proceed with conditions, or rework.
 
-My product focus: surfacing objections while they are still cheap to fix, tying each finding to evidence in the text or naming what is missing, and showing where AI models disagree.
+My product focus: making cross-functional trade-offs explicit, holding every finding to evidence, and treating disagreement between AI models as a prompt for human judgment, not something to hide behind a single answer.
 
 Explore the project → https://github.com/aastha0208/product-roast-arena
 
