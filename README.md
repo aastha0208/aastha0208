@@ -38,7 +38,7 @@ Jira · Confluence · Miro · Figma · Agile / SAFe
 ## 🚀 Featured Projects
 
 ### Product Roast Arena
-**Four AI critic personas, multiple models, one verdict on whether a product idea is ready for engineering**
+**Four AI critics, across multiple models, test whether a product idea is ready for engineering**
 
 Four AI critic personas, the Skeptical Buyer, the 3 AM Engineer, the Impatient User and the Gatekeeper (security and compliance), challenge an idea or spec before engineering time is committed. They surface the objections that usually arrive late, in design review, security review or after launch, and a referee turns their views into a clear call: proceed, proceed with conditions, or rework.
 
