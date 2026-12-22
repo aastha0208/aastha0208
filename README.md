@@ -37,6 +37,15 @@ Jira · Confluence · Miro · Figma · Agile / SAFe
 
 ## 🚀 Featured Projects
 
+### Product Roast Arena
+**Cross-functional review of a product idea before engineering starts**
+
+Four AI critics (a skeptical buyer, a 3 AM engineer, an impatient user and a security gatekeeper) review an idea or spec, then The Referee weighs their views into one verdict with the top fixes. Claude, GPT and Gemini can each give an opinion, and their findings combine into one short checklist.
+
+My product focus: surfacing objections while they are still cheap to fix, tying each finding to evidence in the text or naming what is missing, and showing where AI models disagree.
+
+Explore the project → https://github.com/aastha0208/product-roast-arena
+
 ### Prompt Eval Gate
 **Decision support for releasing AI prompt changes**
 
